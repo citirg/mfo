@@ -1,31 +1,30 @@
 # MFO
 
-Minimal Python implementation of **MFO**, a population-based metaheuristic,
-with an example of weighted sum rate (WSR) maximization in downlink
-multicarrier NOMA.
+Python implementation of **MFO**, a population-based metaheuristic, with
+baselines (PSO, GA, TLBO, projected-gradient) and the experiments for
+weighted sum rate (WSR) maximization in downlink multicarrier NOMA.
 
 ## Files
 
 | File | Content |
 |---|---|
-| `mfo.py` | MFO optimizer (generic, works with any fitness function) |
-| `noma.py` | Minimal MC-NOMA WSR model with SIC and a per-subcarrier user limit |
-| `demo.py` | Example run for several values of `P_max` |
+| `mfo.py` | Shortcut: `from mfo import mfo` |
+| `optimizers.py` | MFO, PSO, GA, TLBO and the gradient baseline (same interface, fixed evaluation budget) |
+| `noma.py` | MC-NOMA WSR model: path loss, Rayleigh fading, SIC, top-M users per subcarrier |
+| `demo.py` | Runs all methods on one channel realization |
+| `run_experiments.py` | 30 channel realizations: main scenario, fixed channel, P_max sweep, scalability, sensitivity |
+| `timing.py` | Runtime measurement |
+| `analyze.py` | Statistics (Friedman, Wilcoxon) and figures |
+| `results/` | Raw results (JSON) |
 
 ## Usage
 
 ```bash
 pip install -r requirements.txt
 python demo.py
+python run_experiments.py          # all experiments (or: main fixed pmax scale sens)
+python timing.py && python analyze.py
 ```
 
-Using MFO on your own problem:
-
-```python
-from mfo import mfo
-best_x, best_f, history = mfo(my_fitness, dim=10, lb=0, ub=1,
-                              pop_size=30, iters=50, maximize=True)
-```
-
-This is a minimal reference implementation; parameter defaults
-(`alpha`, `beta`, `gamma`, `sigma`) are illustrative.
+MFO parameters (defaults): `alpha=0.5`, `beta=0.5`, `gamma=0.3`, `sigma_frac=0.3`,
+population 30, budget 3000 fitness evaluations.
