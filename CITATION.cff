@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Mudik Flow Optimization (MFO): A Human-Behavior-Inspired Metaheuristic for Weighted Sum Rate Maximization in Multicarrier NOMA Systems (source code)"
+repository-code: "https://github.com/citirg/mfo"
+type: software
+authors:
+  - {family-names: Akbari, given-names: Naufal Gazel}
+  - {family-names: Rafi, given-names: "Muhammad Fa'iz"}
+  - {family-names: Abdalla, given-names: Abdi T.}
+  - {family-names: Putrada, given-names: Aji Gautama}
+  - {family-names: Kurniasari, given-names: Andi Shafiradyah}
+  - {name: Wahidin}
+  - {family-names: Fiona, given-names: Sri Anggeny Marta}
+preferred-citation:
+  type: article
+  title: "Mudik Flow Optimization (MFO): A Human-Behavior-Inspired Metaheuristic for Weighted Sum Rate Maximization in Multicarrier NOMA Systems"
+  journal: "Jurnal TEKTRIKA"
+  year: 2026
+  notes: "Under review"
+  authors:
+    - {family-names: Akbari, given-names: Naufal Gazel}
+    - {family-names: Rafi, given-names: "Muhammad Fa'iz"}
+    - {family-names: Abdalla, given-names: Abdi T.}
+    - {family-names: Putrada, given-names: Aji Gautama}
+    - {family-names: Kurniasari, given-names: Andi Shafiradyah}
+    - {name: Wahidin}
+    - {family-names: Fiona, given-names: Sri Anggeny Marta}
